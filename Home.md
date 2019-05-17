@@ -6,7 +6,7 @@ Trying out the new wiki
 3. Code
 
 ## New Page
-
+[New Page](https://github.com/ilancs/hello-world/wiki/Another-Page)
 
 ## Diagram
 
